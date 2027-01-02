@@ -1,0 +1,268 @@
+{
+  "id": "7722601253364108557",
+  "desc": "",
+  "createTime": "1798058240",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7722601253364108557",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=XEKw3v3ef71ksQlB5vcFyRkRyck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=XEKw3v3ef71ksQlB5vcFyRkRyck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7041947486202479621",
+    "shortId": "",
+    "uniqueId": "namelessfaces_",
+    "nickname": "Nameless Faces",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/41952d50559ae533d0dc9004e221db26~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=812176d8&x-expires=1799064000&x-signature=c1nGdxinCwULO1TMpLMhJRuwGy0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/41952d50559ae533d0dc9004e221db26~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9b0c0b83&x-expires=1799064000&x-signature=hRoo3GliuxIkr%2F2MSVOtucF94PY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/41952d50559ae533d0dc9004e221db26~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=0ad6ab8e&x-expires=1799064000&x-signature=Yzd96KQc%2BniN5Z3PI0tSo1pOxLs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "True crime, missing persons & cold cases. Follow and help share their stories.",
+    "createTime": 1639581344,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAat6aF6tJWCRST3CkNPakFi6agsEX0lhQdqV3pRAbM-KEj55XzcG6cUaGuGM9xwt4",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 3,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 0,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7302612313206720513",
+    "title": "B2 - An autumnal equinox",
+    "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/owhYDpaIffztdYSQ2CLKFItGASg3qD50eEsaug",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8ZBTiBtAVlfD6e7cmcOCEQ3wAEtEAPCB5KFig~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8ZBTiBtAVlfD6e7cmcOCEQ3wAEtEAPCB5KFig~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8ZBTiBtAVlfD6e7cmcOCEQ3wAEtEAPCB5KFig~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "authorName": "The Caretaker",
+    "original": false,
+    "private": false,
+    "duration": 60,
+    "album": "Everywhere at the End of Time (Stage 1)",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 60,
+      "preciseShootDuration": 60,
+      "preciseAuditionDuration": 60,
+      "preciseVideoDuration": 60
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "1716928880",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTkwMDc4MTIsImlhdCI6MTc5ODc0ODYxMiwiaXNzIjoiTUo3OTdEOFU2RiJ9.Nmp1nf0W3drMMZBf8v9G0GZ6xrT6f114Qyvrk1b3vATSNhZ5QVOluQ1umYIxijBjGMbNPQUIRXVO46r5jVwNGw"
+            }
+          },
+          "MetaSongId": "7302577916466120706"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "271gbbAWgk4BjWXplTYhPO",
+          "MetaSongId": "7302577916466120706"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 60
+  },
+  "challenges": [],
+  "stats": {
+    "diggCount": 57100,
+    "shareCount": 1171,
+    "commentCount": 196,
+    "playCount": 601300,
+    "collectCount": "6057"
+  },
+  "statsV2": {
+    "diggCount": "57100",
+    "shareCount": "1171",
+    "commentCount": "196",
+    "playCount": "601300",
+    "collectCount": "6057",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 11800,
+    "followingCount": 0,
+    "heart": 477700,
+    "heartCount": 477700,
+    "videoCount": 42,
+    "diggCount": 1111,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=6yqx0ib9DvuMqtGdNwjtBflO0vQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=XEKw3v3ef71ksQlB5vcFyRkRyck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/d5a4ae5aa6aa488aa59f839d9aac57bc~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=V5tX6hADH5eEvBQGAiJVVclCSDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/d5a4ae5aa6aa488aa59f839d9aac57bc~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=FFBU47tVSmGaFxDKkFkTS31Bn9c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/83cc20b7f40645f69b17430301ee9f74~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=44XM0zNzKKlzCeoKrZefL2aEuvo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/83cc20b7f40645f69b17430301ee9f74~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=H1We0J2Q3y9WBSoP2Z3%2F2jr8btU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/b6e671261e584ffab05bb4a6543131c1~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=OerzAxW30S5ac4qw5qtWXQOI1wo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/b6e671261e584ffab05bb4a6543131c1~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=E66RWjoIaOZ%2B7NO%2BlYnraDeKivU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/c0b619a29df249ecbb40fd9ccc938aab~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=pVA9X%2BnLD5Ha2RDMw0TUf9a%2F3c8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/c0b619a29df249ecbb40fd9ccc938aab~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=AkqPuAkInjv8pZ0UXBZJPN9LCvg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=XEKw3v3ef71ksQlB5vcFyRkRyck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=6yqx0ib9DvuMqtGdNwjtBflO0vQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1920
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=XEKw3v3ef71ksQlB5vcFyRkRyck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/216bccaf9ca543fb95dc2e4fbcfe4cbe~tplv-photomode-image.jpeg?dr=9616&x-expires=1799064000&x-signature=6yqx0ib9DvuMqtGdNwjtBflO0vQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1920
+    },
+    "title": "Wembley Point Woman, 2004"
+  },
+  "locationCreated": "US",
+  "suggestedWords": [
+    "wembley point woman",
+    "wembley point",
+    "jane doe",
+    "jane",
+    "wembley",
+    "movie jane doe",
+    "jane doe character",
+    "painting that destroyed itself",
+    "women claiming to be right bottle game",
+    "a woman"
+  ],
+  "contents": [],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "en",
+  "titleTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "11800",
+    "followingCount": "0",
+    "heart": "477700",
+    "heartCount": "477700",
+    "videoCount": "42",
+    "diggCount": "1111",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "namelessfaces_",
+  "date": "2026-12-23T20:37:20",
+  "post_type": "image"
+}
